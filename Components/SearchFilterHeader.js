@@ -22,7 +22,7 @@ function SearchFilterHeader({ regions }) {
   });
   return (
     <div className="flex flex-col items-center md:items-start gap-y-6 md:gap-0 md:flex-row justify-between py-7">
-      <div className="search relative w-full max-w-md px-4 md:px-0">
+      <div className="search relative w-full max-w-md">
         <input
           type="text"
           className="w-full pl-12 pr-4 py-4 dark:-bg--clr-Dark-Blue-DMode shadow-lg dark:text-white rounded-lg focus:outline-none dark:placeholder:text-white placeholder:text-sm"
@@ -30,7 +30,7 @@ function SearchFilterHeader({ regions }) {
           value={searchString}
           onChange={(e) => setSearchString(e.target.value)}
         />
-        <AiOutlineSearch className="absolute left-7 md:left-3 top-5 h-5 w-5 dark:text-white -text--clr-Dark-Blue-DMode" />
+        <AiOutlineSearch className="absolute left-3 top-5 h-5 w-5 dark:text-white -text--clr-Dark-Blue-DMode" />
       </div>
       <div className="relative">
         <button

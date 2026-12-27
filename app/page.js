@@ -19,7 +19,7 @@ export default function Home() {
   }, [getCountries]);
   return (
     <main className="dark:-bg--clr-Very-Dark-Blue-DMode dark:text-white -bg--clr-Very-Light-Gray-LMode  font-cfont">
-      <div className="container m-auto">
+      <div className="container m-auto px-5 md:px-8 pb-10">
         <SearchFilterHeader regions={regions} />
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-items-center md:justify-items-stretch gap-6">
           {countries.map((country, index) => {

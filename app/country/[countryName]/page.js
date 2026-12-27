@@ -19,7 +19,7 @@ let Page = ({ params }) => {
 
   return (
     <div className="dark:-bg--clr-Very-Dark-Blue-DMode dark:text-white h-full flex flex-col justify-center -bg--clr-Very-Light-Gray-LMode">
-      <div className="container mx-auto p-5">
+      <div className="container mx-auto p-5 md:px-8">
         <Link
           href="/"
           className="flex items-center mb-10 lg:mb-20 dark:-bg--clr-Dark-Blue-DMode shadow-lg dark:text-white dark:hover:-bg--clr-Very-Dark-Blue-DMode dark:hover:ring-2 -ring--clr-Dark-Blue-DMode transition-all w-fit px-6 py-2 rounded-md cursor-pointer"
