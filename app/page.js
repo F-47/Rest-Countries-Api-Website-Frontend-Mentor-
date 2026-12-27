@@ -53,7 +53,7 @@ export default function Home() {
                   <div className="details">
                     <div>
                       <span className="font-bold">Population: </span>
-                      {population}
+                      {population?.toLocaleString("en-US") ?? "Unknown"}
                     </div>
                     <div>
                       <span className="font-bold">Region: </span>

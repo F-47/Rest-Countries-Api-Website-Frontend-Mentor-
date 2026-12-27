@@ -49,7 +49,7 @@ let Page = ({ params }) => {
                       <span className="text-lg">Native Name: </span>
                       <span className="text-gray-400">
                         {Object.values(country[0]?.name.nativeName)[0]
-                          .official || "No Name"}
+                          ?.official || "No Name"}
                       </span>
                     </div>
                   ) : null}
@@ -57,7 +57,7 @@ let Page = ({ params }) => {
                     <div className="population mb-2">
                       <span className="text-lg">Population: </span>
                       <span className="text-gray-400">
-                        {country[0]?.population}
+                        {country[0]?.population.toLocaleString("en-US")}
                       </span>
                     </div>
                   ) : null}
@@ -102,11 +102,7 @@ let Page = ({ params }) => {
                   <div className="languages">
                     <span className="text-lg">Languages: </span>
                     <span className="text-gray-400">
-                      {Object.keys(country[0]?.languages)
-                        .map(
-                          (str) => str.charAt(0).toUpperCase() + str.slice(1)
-                        )
-                        .join(", ")}
+                      {Object.values(country[0]?.languages).join(", ")}
                     </span>
                   </div>
                 ) : null}
